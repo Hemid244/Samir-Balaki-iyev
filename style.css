@@ -1,3 +1,4 @@
+@charset "UTF-8";
 html {
   scroll-behavior: smooth;
 }
@@ -55,4 +56,18 @@ body {
 .result-photo-link:hover .result-photo {
   transform: scale(1.02);
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14);
+}
+
+.book-cover {
+  height: 190px; /* Daha kiçik etmək üçün 150px - 170px, orta üçün 200px edə bilərsiniz */
+  width: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+  background-color: #ffffff;
+  padding: 8px;
+  transition: transform 0.25s ease;
+}
+
+.book-card-link:hover .book-cover {
+  transform: scale(1.03);
 }/*# sourceMappingURL=style.css.map */
