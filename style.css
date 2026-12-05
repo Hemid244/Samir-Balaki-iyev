@@ -1,0 +1,42 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+.navbar-logo {
+  width: 30px;
+  height: 30px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  margin-right: 8px;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 70px 0;
+  border-bottom: 1px solid #dee2e6;
+}
+.hero-section .teacher-avatar {
+  width: 180px;
+  height: 180px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease;
+}
+.hero-section .teacher-avatar:hover {
+  transform: scale(1.04);
+}
+.hero-section .hero-subtitle {
+  max-width: 600px;
+  margin: 0 auto 25px auto;
+  color: #6c757d;
+  font-size: 1.15rem;
+}/*# sourceMappingURL=style.css.map */
